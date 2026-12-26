@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Лимб: затмение</title>
+<meta name="claude:search" content="Промо-сайт вымышленной компании «Лимб», которая защищает данные. Шесть сцен солнечного затмения из тысяч нитей света: одно движение колеса запускает переход, диск можно двигать и бросать мышью. Ниже обычная страница с тарифами, шагами, вопросами и футером.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Лимб закрывает данные компании от всех, кому они не нужны. Учебный промо-сайт, компания и цены вымышлены.">
+<meta name="theme-color" content="#111f3c">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:title" content="Лимб: видно только вам"><meta property="og:description" content="Солнечное затмение, которое можно подвинуть рукой."><meta property="og:url" content="https://dark1367.github.io/Nado/"><meta property="og:image" content="https://dark1367.github.io/Nado/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="js/main.js"><link rel="modulepreload" href="js/gl.js"><link rel="modulepreload" href="js/scroll.js"><link rel="modulepreload" href="js/data.js"><link rel="modulepreload" href="js/page.js">
+<noscript><style>#track{height:auto!important}#stage{position:static!important;height:auto!important;overflow:visible!important}#gl,#disc,#tag,.hint,.meter{display:none!important}.sc,.sc *{position:static!important;visibility:visible!important}.sc{padding:48px 6vw}</style></noscript>
+</head><body>
+<header id="nav"><a class="logo" href="#start"><i id="mark" aria-hidden="true"></i>Лимб</a>
+<nav id="ph" aria-label="Сцены"></nav>
+<a class="lnk" href="#tarify">Тарифы</a><a class="lnk" href="#voprosy">Вопросы</a><a class="btn small" href="#nachat"><i></i>Запросить показ</a></header>
+<main>
+<div id="track"><div id="stage"><canvas id="gl" aria-hidden="true"></canvas>
+<section class="sc s1" aria-label="Старт"><h1 aria-label="Видно только вам"><span class="k h1a">Видно</span><span class="k h1b">только <br>вам</span></h1>
+<p class="sub q">Лимб закрывает данные компании <br>от всех, кому они не нужны.</p><p class="hint">Потяните диск, и на город вернётся день</p></section>
+<section class="sc s2" aria-label="Разбор"><h2 class="k">Пять частей <br>одного затмения</h2><div id="lab"></div></section>
+<section class="sc s3" aria-label="Три способа закрыть"><h2 class="k">Три способа <br>закрыть</h2>
+<div class="rest q"><div class="tabs" id="types" role="group" aria-label="Вид затмения"></div><div class="say" id="tsay" aria-live="polite"></div></div></section>
+<section class="sc s4" aria-label="Закройте сами"><h2 class="k">Закройте сами</h2>
+<div class="rest"><p class="sub">Бросьте диск в солнце мышью <br>или доведите стрелками.</p>
+<div class="meter"><output id="pc">0%</output><p id="ms" aria-live="polite">солнца закрыто</p><button id="again" type="button" class="link">Убрать диск</button></div></div></section>
+<section class="sc s5" aria-label="Небо подскажет"><h2 class="k">Небо <br>подскажет</h2>
+<div class="rest q"><div class="tabs" id="moods" role="group" aria-label="Состояние"></div><div class="say" id="msay" aria-live="polite"></div><p class="tip">Подведите курсор к диску: для неба вы чужой.</p></div></section>
+<section class="sc s6" aria-label="Финал"><h2 class="k">Всё закрыто<span class="end" aria-hidden="true"></span></h2>
+<div class="rest"><p class="price">от 290 ₽ за рабочее место в месяц</p><div class="go"><a class="btn hot" href="#nachat"><i></i>Запросить показ</a><a class="btn" href="#tarify"><i></i>Сравнить тарифы</a></div></div></section>
+<button id="disc" type="button" hidden></button><span id="tag" aria-hidden="true"><b>чужой</b></span>
+</div></div>
+<div id="page">
+<section id="tarify"><h2>Выберите затмение</h2>
+<div class="seats"><label for="seats">Сколько у вас людей</label><input id="seats" type="range" min="25" max="1000" step="25" value="100"><output id="so" for="seats">100 рабочих мест</output></div>
+<div class="plans">
+<article data-price="290"><i class="ec" style="--x:-34%;--y:14%"></i><h3>Наблюдение</h3><p class="p">290 ₽</p><p class="per">за место в месяц</p><p>Файлы открыты коллегам, каждый просмотр записан: кто, когда и с какого места.</p><p class="sum">29 000 ₽ в месяц за всех</p></article>
+<article data-price="540"><i class="ec" style="--x:0%;--y:0%;--k:.84"></i><h3>Граница</h3><p class="p">540 ₽</p><p class="per">за место в месяц</p><p>Снаружи виден только край: название, дата, владелец. Содержимое открывают по запросу.</p><p class="sum">54 000 ₽ в месяц за всех</p></article>
+<article data-price="890"><i class="ec all" style="--x:0%;--y:0%"></i><h3>Горизонт</h3><p class="p">890 ₽</p><p class="per">за место в месяц</p><p>Снаружи не видно ничего. Список допущенных ведёте вы сами.</p><p class="sum">89 000 ₽ в месяц за всех</p></article></div>
+<p class="note">От 300 мест цена ниже на 10%, от 700 на 20%.</p></section>
+<section id="vnutri"><h2>Что внутри</h2><div class="rows">
+<details><summary><h3>Журнал</h3><span>Кто, когда и с какого места открыл файл.</span></summary><p>Запись появляется сразу и не редактируется, даже администратором. Журнал можно выгрузить таблицей за любой период.</p></details>
+<details><summary><h3>Доступ</h3><span>Закрывается в ту минуту, когда человек вышел из проекта.</span></summary><p>Права привязаны к проекту, а не к папке. Убрали человека из списка, и у него гаснут все файлы проекта, включая уже открытые.</p></details>
+<details><summary><h3>Копии</h3><span>Скачивание и печать разрешаются отдельно, по людям и папкам.</span></summary><p>На экране и на бумаге остаётся имя того, кто открыл файл. Сфотографировать экран всё ещё можно, но по снимку видно, чей он.</p></details>
+<details><summary><h3>Подрядчики</h3><span>Видят свою часть и только на срок договора.</span></summary><p>Гостю нужна ссылка и код, программа не ставится. В последний день договора доступ закрывается сам.</p></details>
+<details><summary><h3>Тревога</h3><span>Сообщение, если папку качают целиком или открывают ночью.</span></summary><p>Правила настраиваете вы: сколько файлов, в какое время, из какой страны. Лимб может только предупредить или сразу закрыть доступ.</p></details></div></section>
+<section id="nachat"><h2>Как начать</h2><ol class="steps">
+<li><i class="ec" style="--x:-96%"></i><h3>Показ</h3><p>Полчаса по видеосвязи, на ваших примерах.</p></li>
+<li><i class="ec" style="--x:-54%"></i><h3>Проба</h3><p>Две недели на одном отделе, бесплатно.</p></li>
+<li><i class="ec" style="--x:-24%"></i><h3>Люди</h3><p>Загружаете список сотрудников, раздаёте права по группам.</p></li>
+<li><i class="ec all" style="--x:0%"></i><h3>Готово</h3><p>Включаете для всей компании. Старые файлы закрываются сами.</p></li></ol>
+<p class="ask">Чтобы запросить показ, напишите на <b>pokaz@limb.example</b></p></section>
+<section id="voprosy"><h2>Вопросы</h2><div class="rows one">
+<details><summary><h3>Где хранятся файлы?</h3></summary><p>Там же, где сейчас: на вашем сервере или в вашем облаке. Лимб хранит только ключи и журнал.</p></details>
+<details><summary><h3>Что увидят сотрудники?</h3></summary><p>Обычные папки. Если файл закрыт, рядом с ним стоит чёрный кружок и кнопка «Попросить доступ».</p></details>
+<details><summary><h3>Что будет, если пропадёт интернет?</h3></summary><p>Файлы, открытые сегодня, работают ещё восемь часов. Потом Лимб попросит связь, чтобы проверить права.</p></details>
+<details><summary><h3>Можно ли уйти от вас?</h3></summary><p>Да. Все файлы открываются одной командой, журнал остаётся у вас.</p></details></div></section>
+</div></main>
+<footer><p>© 2026 Лимб. Учебный проект, компания, цены и возможности вымышлены.</p><nav aria-label="Низ страницы"><a href="#start">К затмению</a><a href="#tarify">Тарифы</a><a href="#voprosy">Вопросы</a></nav></footer>
+<script type="module" src="js/main.js"></script></body></html>

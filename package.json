@@ -1,0 +1,8 @@
+{
+  "name": "limb-zatmenie",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1"
+  }
+}
